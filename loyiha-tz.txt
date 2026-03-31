@@ -1,0 +1,18 @@
+
+
+Loyihada nimalar bo'ladi.
+
+
+Book, Author modellari bo'ladi.
+
+API endpoint 
+
+/book/list
+/author/list
+/book/list/?author_id=15
+/book/create/
+/book/update/1/
+/book/delete/1/
+/author/login/
+/author/register/
+/author/logout/
