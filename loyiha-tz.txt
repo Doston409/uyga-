@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 
 Loyihada nimalar bo'ladi.
@@ -6,13 +7,25 @@ Loyihada nimalar bo'ladi.
 Book, Author modellari bo'ladi.
 
 API endpoint 
+=======
+loyihada nmalar boladi.
+
+Book, Author modellar boladi.
+>>>>>>> 80c8953952119ea366a2b5ed99e7924998694ce1
 
 /book/list
 /author/list
 /book/list/?author_id=15
 /book/create/
 /book/update/1/
+<<<<<<< HEAD
 /book/delete/1/
 /author/login/
 /author/register/
 /author/logout/
+=======
+/book/delate/1/
+/author/login/
+/author/register/
+/author/logout/
+>>>>>>> 80c8953952119ea366a2b5ed99e7924998694ce1

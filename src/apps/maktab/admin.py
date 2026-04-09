@@ -1,8 +1,8 @@
 from django.contrib import admin
-from .models import Telefon
+from .models import maktab
 
 # Register your models here.
 
 
-admin.site.register(Telefon)
+admin.site.register(maktab)
 

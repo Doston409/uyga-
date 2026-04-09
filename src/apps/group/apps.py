@@ -2,4 +2,4 @@ from django.apps import AppConfig
 
 
 class TelefonConfig(AppConfig):
-    name = 'apps.planshet'
+    name = 'apps.group'

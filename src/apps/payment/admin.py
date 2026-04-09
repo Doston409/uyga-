@@ -1,8 +1,8 @@
 from django.contrib import admin
-from .models import Planshet
+from .models import Payment
 
 # Register your models here.
 
 
-admin.site.register(Planshet)
+admin.site.register(Payment)
 
